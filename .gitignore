@@ -1,0 +1,133 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/
+
+# === Auto-added: Exclude Models, Data, Environments & Large Files ===
+# Environments & Dependencies
+node_modules/
+.venv/
+venv/
+.venv-win/
+.venv_backup/
+__pycache__/
+*.pyc
+.pytest_cache/
+.dart_tool/
+build/
+dist/
+.next/
+.gradle/
+jdk/
+*.dill
+*.node
+
+# Models & Weights
+models/
+model/
+weights/
+checkpoints/
+ai_model/*.h5
+ai_model/*.pt
+ai_model/*.pth
+ai_model/*.onnx
+ai_model/*.pkl
+ai_model/*.joblib
+ai_model/*.tflite
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+*.keras
+*.pkl
+*.pickle
+*.joblib
+*.safetensors
+*.tflite
+*.pb
+*.ckpt
+*.weights
+*.model
+*.gguf
+*.ggml
+*.mar
+*.bin
+
+# Data & Datasets
+data/
+dataset/
+datasets/
+scraped_data/
+scraped_assets/
+downloaded_assets/
+storage/
+*.csv
+*.parquet
+*.feather
+*.arrow
+*.tsv
+*.sqlite
+*.sqlite3
+*.db
+
+# Archives, Media & Installers
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.apk
+*.exe
+*.mp4
+*.avi
+*.mov
+*.log
+
+# Secrets
+.env
+.env.local
+.env.production
